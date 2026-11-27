@@ -1,4 +1,4 @@
-import { CalendarDays, CheckCircle2, Circle, ListTodo, NotebookPen, PenLine, Plus, Sprout, Telescope, Trash2 } from "lucide-react";
+import { CalendarDays, CheckCircle2, Circle, ListTodo, NotebookPen, PenLine, Plus, Sparkles, Sprout, Telescope, Trash2 } from "lucide-react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
@@ -84,9 +84,14 @@ export default async function DashboardPage() {
           </>
         }
       >
-        <Link className="cozy-button hero-cta" href={continueHref}>
-          <PenLine size={16} /> {latest[0] ? "Continue writing" : "Start your personal statement"}
-        </Link>
+        <div className="hero-ctas">
+          <Link className="cozy-button hero-cta" href={continueHref}>
+            <PenLine size={16} /> {latest[0] ? "Continue writing" : "Start your personal statement"}
+          </Link>
+          <Link className="cozy-button secondary hero-cta" href="/demo">
+            <Sparkles size={16} /> See the AI demo
+          </Link>
+        </div>
       </IllustratedHero>
 
       <div className="dashboard-row">
@@ -220,6 +225,7 @@ export default async function DashboardPage() {
             <QuickActionTile hint="Find themes in your experiences" href="/essays?section=garden" icon={<Sprout size={18} />} title="Explore ideas" tone="sage" />
             <QuickActionTile hint="Programs, labs and clubs" href="/research" icon={<Telescope size={18} />} title="Research a college" tone="blue" />
             <QuickActionTile hint="Deadlines and checklists" href="/colleges" icon={<CalendarDays size={18} />} title="Open my map" tone="butter" />
+            <QuickActionTile hint="A 2-minute tour of the AI tools" href="/demo" icon={<Sparkles size={18} />} title="See the AI demo" tone="sage" />
           </div>
         </CozyCard>
       </div>

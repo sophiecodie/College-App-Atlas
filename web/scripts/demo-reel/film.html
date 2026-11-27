@@ -1,0 +1,207 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Atlas reel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=block">
+<style>
+  :root { --cream: #fbf6ec; --sage: #4f7f6e; --sage-soft: #dcebe3; --butter: #f8d98c; --ink: #2c2724; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; font-family: Fraunces, Georgia, serif; }
+  body { background: radial-gradient(ellipse at 50% 40%, #2f5547 0%, #1d362d 60%, #15291f 100%); color: var(--cream); position: relative; }
+  .logo { position: absolute; top: 22px; right: 34px; font-weight: 600; font-size: 20px; letter-spacing: 0.01em; }
+  .logo b { color: var(--butter); font-weight: 600; }
+  .label { position: absolute; top: 26px; left: 36px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; opacity: 0; transition: opacity .4s; }
+  .label::before { content: "●"; color: var(--butter); margin-right: 10px; font-size: 10px; vertical-align: 2px; }
+  .frame { position: absolute; left: 130px; top: 66px; width: 1020px; height: 552px; border-radius: 14px; overflow: hidden; background: var(--cream); box-shadow: 0 30px 80px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08); }
+  .chrome { height: 32px; background: #efe8da; display: flex; align-items: center; gap: 7px; padding: 0 14px; border-bottom: 1px solid #e2d9c6; }
+  .chrome i { width: 11px; height: 11px; border-radius: 50%; background: #d9cdb8; display: block; }
+  .chrome .url { margin-left: 14px; flex: 1; max-width: 420px; height: 20px; border-radius: 6px; background: #fbf7ef; color: #7a736a; font-size: 11.5px; display: flex; align-items: center; padding: 0 10px; font-family: system-ui, sans-serif; }
+  .viewport { position: relative; width: 1020px; height: 520px; overflow: hidden; }
+  iframe { position: absolute; left: 0; top: 0; width: 1200px; height: 612px; border: 0; transform: scale(0.85); transform-origin: 0 0; }
+  .caption { position: absolute; left: 0; right: 0; bottom: 30px; text-align: center; font-size: 21px; line-height: 1.35; padding: 0 90px; white-space: nowrap; text-shadow: 0 2px 12px rgba(0,0,0,.5); opacity: 0; transition: opacity .35s; z-index: 6; }
+  .card { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 45%, #2f5547 0%, #1d362d 65%, #15291f 100%); opacity: 0; transition: opacity .5s; pointer-events: none; z-index: 5; }
+  .card.on { opacity: 1; }
+  .chapter { background: var(--butter); color: var(--ink); border-radius: 14px; padding: 34px 56px 40px; min-width: 520px; box-shadow: 0 30px 70px rgba(0,0,0,.35); transform: translateY(10px) scale(.98); transition: transform .6s cubic-bezier(.22,1,.36,1); }
+  .card.on .chapter { transform: none; }
+  .chapter small { display: block; font-size: 14px; letter-spacing: .2em; font-weight: 600; opacity: .7; margin-bottom: 6px; }
+  .chapter strong { font-size: 60px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.05; }
+  .title { text-align: center; }
+  .title h1 { margin: 0; font-size: 84px; font-weight: 600; letter-spacing: -0.015em; }
+  .title h1 b { color: var(--butter); font-weight: 600; }
+  .title p { margin: 14px 0 0; font-size: 28px; color: #cfe3d8; }
+  .title .pill { display: inline-block; margin-top: 30px; padding: 12px 26px; border-radius: 999px; background: var(--butter); color: var(--ink); font-size: 22px; font-weight: 600; }
+  .cursor { position: absolute; z-index: 4; width: 26px; height: 26px; left: 640px; top: 400px; transition: left .9s cubic-bezier(.45,0,.2,1), top .9s cubic-bezier(.45,0,.2,1); pointer-events: none; opacity: 0; filter: drop-shadow(0 3px 5px rgba(0,0,0,.35)); }
+  .cursor.on { opacity: 1; }
+  .ripple { position: absolute; z-index: 3; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: rgba(248,217,140,.55); animation: ripple .6s ease-out forwards; pointer-events: none; }
+  @keyframes ripple { from { transform: scale(.3); opacity: 1; } to { transform: scale(1.6); opacity: 0; } }
+</style>
+</head>
+<body>
+  <div class="logo">CollegeAtlas<b>✦</b></div>
+  <div class="label" id="label"></div>
+  <div class="frame">
+    <div class="chrome"><i></i><i></i><i></i><div class="url">collegeappatlas.sophieshih.com/demo</div></div>
+    <div class="viewport"><iframe id="app" src="/demo?record=1"></iframe></div>
+  </div>
+  <svg class="cursor" id="cursor" viewBox="0 0 24 24"><path d="M4 2l15 9.5-6.6 1.4L16 21l-3 1.3-3.6-8.2L4 18.5z" fill="#fff" stroke="#1d362d" stroke-width="1.4" stroke-linejoin="round"/></svg>
+  <div class="caption" id="caption"></div>
+  <div class="card on" id="card"></div>
+<script>
+const $ = (id) => document.getElementById(id);
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const SCALE = 0.85, FX = 130, FY = 66 + 32;
+let t0 = 0; const cues = []; let openCue = null;
+const app = () => $("app").contentWindow;
+const doc = () => $("app").contentDocument;
+const q = (sel, text) => [...doc().querySelectorAll(sel)].find((el) => !text || el.textContent.includes(text));
+
+function now() { return (performance.now() - t0) / 1000; }
+function caption(text) {
+  if (openCue) { openCue.end = now(); cues.push(openCue); openCue = null; }
+  const el = $("caption");
+  el.style.opacity = 0;
+  setTimeout(() => { el.textContent = text || ""; el.style.opacity = text ? 1 : 0; }, text ? 180 : 0);
+  if (text) openCue = { start: now() + 0.18, text };
+}
+function label(text) { const el = $("label"); el.style.opacity = 0; setTimeout(() => { el.textContent = text; el.style.opacity = text ? 1 : 0; }, 300); }
+async function card(html, ms) { $("card").innerHTML = html; $("card").classList.add("on"); await wait(ms); $("card").classList.remove("on"); await wait(500); }
+function chapterCard(n, title) { return `<div class="chapter"><small>${String(n).padStart(2, "0")}</small><strong>${title}</strong></div>`; }
+function pointFor(el) {
+  const r = el.getBoundingClientRect();
+  return { x: FX + (r.left + r.width / 2) * SCALE, y: FY + (r.top + r.height / 2) * SCALE };
+}
+async function moveTo(el) { const p = pointFor(el); const c = $("cursor"); c.classList.add("on"); c.style.left = p.x - 4 + "px"; c.style.top = p.y - 2 + "px"; await wait(1000); return p; }
+async function click(el) {
+  const p = await moveTo(el);
+  const r = document.createElement("div"); r.className = "ripple"; r.style.left = p.x + "px"; r.style.top = p.y + "px"; document.body.appendChild(r); setTimeout(() => r.remove(), 700);
+  el.click(); await wait(250);
+}
+async function hover(el) {
+  await moveTo(el);
+  el.dispatchEvent(new MouseEvent("mouseover", { bubbles: true, relatedTarget: doc().body }));
+}
+function unhover(el) { el.dispatchEvent(new MouseEvent("mouseout", { bubbles: true, relatedTarget: doc().body })); }
+async function scrollTo(el, offset = 20) {
+  const w = app(); const y = el.getBoundingClientRect().top + w.scrollY - offset;
+  w.scrollTo({ top: Math.max(0, y), behavior: "smooth" }); await wait(900);
+}
+async function scrollBy(dy) { app().scrollBy({ top: dy, behavior: "smooth" }); await wait(900); }
+async function tab(name) { const el = q(".demo-step", name); el.click(); await wait(500); await scrollTo(doc().querySelector(".demo"), 18); }
+
+async function prepare() {
+  for (let i = 0; i < 120; i++) { try { if (doc() && doc().readyState === "complete" && q(".demo-step")) break; } catch {} await wait(250); }
+  await wait(800);
+  const style = doc().createElement("style");
+  style.textContent = `.demo-public-nav,.demo-header,.demo-honesty,nextjs-portal{display:none!important} html{scroll-behavior:auto!important} .demo-main{padding-top:8px!important}`;
+  doc().head.appendChild(style);
+  await document.fonts.ready;
+}
+
+// Voiceover lines: { id: { text, caption, dur } }. record.mjs injects them as window.VO (from scripts/demo-reel/voiceover.json).
+const VO = window.VO || {};
+const spoken = [];
+// Shows the line's caption and resolves once the narration for it has finished (plus a breath).
+function say(id, fallbackMs = 4000) {
+  const line = VO[id];
+  const text = line ? line.caption : id;
+  if (text) caption(text); else caption("");
+  if (line) spoken.push({ id, at: now() });
+  return wait(line ? line.dur * 1000 + 450 : fallbackMs);
+}
+async function beat(id, actions) { const done = say(id); if (actions) await actions(); await done; }
+
+window.runFilm = async function () {
+  await prepare();
+  t0 = performance.now();
+  window.filmStart = Date.now();
+
+  // Title (the tour resets to an empty canvas behind it, so no stale planted cards ever show)
+  $("card").innerHTML = `<div class="title"><h1>CollegeAtlas<b>✦</b></h1><p>Find your story. Write it yourself.</p></div>`;
+  await wait(1200);
+  await beat("intro");
+  await chapter(1, "Plant your ideas", "Idea Garden", async () => {
+    await tab("Plant ideas");
+    q("button.subtle-link", "Replay").click();
+  });
+
+  // 01 Plant
+  await beat("plant1");
+  await beat("plant2", () => wait(1500));
+  caption("");
+
+  // 02 Discover
+  await chapter(2, "Discover connections", "Discover connections", () => tab("Discover connections"));
+  await beat("disc1", async () => {
+    await click(q("button", "Discover Connections"));
+    await wait(2200);
+    await scrollTo(q(".demo-themes"), 30);
+  });
+  await beat("disc2");
+  await beat("disc3", async () => {
+    const tabs = doc().querySelectorAll(".demo-theme-tab");
+    if (tabs[1]) await click(tabs[1]);
+  });
+  caption("");
+
+  // 03 Outline
+  await chapter(3, "Shape an outline", "Shape an outline", () => tab("Shape an outline"));
+  await beat("out1");
+  await beat("out2", () => scrollBy(300));
+  caption("");
+
+  // 04 Feedback
+  await chapter(4, "Get feedback that asks", "AI feedback", () => tab("Get feedback"));
+  await beat("fb1", async () => {
+    await wait(600);
+    const first = doc().querySelector(".demo-mark");
+    if (first) { await hover(first); await wait(1400); unhover(first); }
+    const gap = doc().querySelector(".demo-mark.gap");
+    if (gap) { await hover(gap); }
+  });
+  const gap = doc().querySelector(".demo-mark.gap"); if (gap) unhover(gap);
+  await beat("fb2", () => scrollBy(220));
+  caption("");
+
+  // 05 Research
+  await chapter(5, "Research with sources", "AI research", () => tab("Research a college"));
+  await beat("res1", async () => {
+    await click([...doc().querySelectorAll(".demo-intro button")].find((b) => b.textContent.trim() === "Research"));
+    await wait(2200);
+    const finding = doc().querySelector(".demo-finding");
+    if (finding) await scrollTo(finding, 60);
+    const show = q("button.subtle-link", "Show quote");
+    if (show) await click(show);
+  });
+  await wait(800);
+  caption("");
+  $("cursor").classList.remove("on");
+
+  // End
+  label("");
+  $("card").innerHTML = `<div class="title"><h1>Your ideas. Your words.</h1><p>Brainstorm, write, research and track, in one cozy place.</p><span class="pill">Try it free at collegeappatlas.sophieshih.com</span></div>`;
+  $("card").classList.add("on");
+  await wait(600);
+  await beat("end");
+  await wait(900);
+  if (openCue) { openCue.end = now(); cues.push(openCue); openCue = null; }
+  window.filmCues = cues;
+  window.filmSpoken = spoken;
+  window.filmEnd = (performance.now() - t0) / 1000;
+  window.filmDone = true;
+};
+
+// A numbered chapter card. `behind` runs while the card fully covers the frame, so resets never show on screen.
+async function chapter(n, title, chapterLabel, behind) {
+  $("card").innerHTML = chapterCard(n, title);
+  $("card").classList.add("on");
+  await wait(550);
+  label(chapterLabel);
+  if (behind) await behind();
+  await wait(900);
+  $("card").classList.remove("on");
+  await wait(550);
+}
+</script>
+</body>
+</html>

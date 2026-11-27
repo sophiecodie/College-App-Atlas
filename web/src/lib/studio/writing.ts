@@ -102,6 +102,7 @@ export const FEEDBACK_INSTRUCTIONS = [
   "Point to places where a concrete detail, decision, or reflection is missing and ask what actually happened, without guessing the answer.",
   "Never invent facts about the student or the college. If a college claim can't be verified from the draft, suggest the student check it.",
   "Be warm, specific, and brief. Avoid generic advice like 'show, don't tell' without pointing to a passage.",
+  "Counts: at most 4 strengths, 1 to 6 questions, at most 5 specificityGaps, at most 4 structureNotes.",
 ].join(" ");
 
 const feedbackJsonSchema = jsonObject({

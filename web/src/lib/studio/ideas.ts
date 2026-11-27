@@ -145,6 +145,7 @@ export const DISCOVER_INSTRUCTIONS = [
   "reflectiveQuestions must be specific to the cards and ask for concrete sensory details, decisions, or changes in thinking.",
   "Ratings are qualitative: authenticity (grounded in the student's own words), specificity, narrativePotential, originality.",
   "Do not write essay paragraphs. Return 2 to 4 themes.",
+  "Counts per theme: 2 to 8 connectedCardIds, 3 to 7 structure beats, 1 to 3 openingScenes, 3 to 6 reflectiveQuestions, at most 5 missingDetails.",
 ].join(" ");
 
 export async function discoverConnections(db: AtlasDb, userId: string, cardIds: string[], options: { caller?: ModelCaller } = {}) {
@@ -257,6 +258,7 @@ export async function exploreTheme(db: AtlasDb, userId: string, themeId: string,
         "Help the student dig deeper into one essay theme drawn from their own idea cards.",
         "Ask questions that surface a specific moment, decision, or change in thinking. Never supply answers, invent details, or write essay prose.",
         "alternativeAngles are different ways to frame the same real experiences. detailsToGather lists concrete things the student should recall or write down.",
+        "Counts: 3 to 6 deeperQuestions, at most 3 alternativeAngles, at most 5 detailsToGather.",
       ].join(" "),
       input: [
         `Theme: ${payload.title}`,

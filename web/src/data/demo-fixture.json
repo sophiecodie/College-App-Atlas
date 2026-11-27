@@ -1,0 +1,343 @@
+{
+  "generatedAt": "2026-11-25T00:50:13.531Z",
+  "model": "claude-opus-5-5",
+  "student": {
+    "name": "Sam"
+  },
+  "ideas": [
+    {
+      "id": "idea-1",
+      "category": "activity",
+      "title": "Volunteering at the botanical garden",
+      "detail": "Saturday mornings in the propagation greenhouse, rooting cuttings from a 90-year-old fig tree before it gets pruned back.",
+      "x": 18,
+      "y": 22
+    },
+    {
+      "id": "idea-2",
+      "category": "family",
+      "title": "Cooking my obāchan's New Year meal",
+      "detail": "Every December I cook osechi from her handwritten cards. The black beans take two days, and next to 'simmer' she only wrote 'until they look right.'",
+      "x": 50,
+      "y": 14
+    },
+    {
+      "id": "idea-3",
+      "category": "interest",
+      "title": "Engineering a go-kart from a lawnmower engine",
+      "detail": "I rebuilt a 6.5 hp engine, machined my own sprocket adapter and tuned the gear ratio until it hit 31 mph in the school parking lot.",
+      "x": 82,
+      "y": 24
+    },
+    {
+      "id": "idea-4",
+      "category": "object_place",
+      "title": "Our gold-seamed donabe",
+      "detail": "Our clay rice pot cracked when I was fifteen. My grandmother and I repaired it with kintsugi lacquer and gold instead of replacing it.",
+      "x": 22,
+      "y": 62
+    },
+    {
+      "id": "idea-5",
+      "category": "trait",
+      "title": "I can hear when something is almost right",
+      "detail": "I can tell a carburetor is running lean, or that dashi is ready, a few seconds before any gauge or timer would.",
+      "x": 52,
+      "y": 52
+    },
+    {
+      "id": "idea-6",
+      "category": "memory",
+      "title": "The night the greenhouse heater failed",
+      "detail": "During a February freeze I helped carry 300 seedlings into the visitor center at midnight. We lost the orchids anyway.",
+      "x": 80,
+      "y": 64
+    },
+    {
+      "id": "idea-7",
+      "category": "contradiction",
+      "title": "I trust gauges, but I cook by feel",
+      "detail": "I tune engines with a tachometer and a feeler gauge, but I measure rice water with my knuckle the way my grandmother does.",
+      "x": 48,
+      "y": 86
+    }
+  ],
+  "themes": [
+    {
+      "title": "'Until they look right': two ways of knowing when something is done",
+      "ratings": {
+        "originality": "strong",
+        "specificity": "promising",
+        "authenticity": "strong",
+        "narrativePotential": "strong"
+      },
+      "structure": [
+        "The recipe card: 'simmer' followed only by 'until they look right'",
+        "The garage: tachometer, feeler gauge, adjusting the gear ratio toward 31 mph",
+        "The contradiction stated plainly: you trust gauges, but you measure rice with your knuckle",
+        "The shared sense: hearing a lean carburetor and ready dashi seconds early",
+        "What you now believe about where measurement ends and judgment begins"
+      ],
+      "connection": "Your obāchan's recipe card says to simmer the black beans 'until they look right.' Your go-kart was tuned until it hit 31 mph. You call yourself someone who trusts gauges, yet you measure rice water with your knuckle and can hear a lean carburetor or ready dashi before a gauge or timer would. The engine and the kitchen look like separate worlds, but your cards suggest they run on the same skill: noticing 'almost right' and acting on it.",
+      "openingScenes": [
+        "Begin with the moment you first read 'until they look right' on your obāchan's handwritten card and realized the instruction stopped there.",
+        "Begin with the moment you heard the carburetor running lean before the tachometer showed anything."
+      ],
+      "whyMeaningful": "This theme comes from a tension you named yourself, the contradiction card, so it is grounded in your own words. It lets you show how you think rather than list what you did. A machining project and a grandmother's handwritten instruction meeting in one sense is an unexpected pairing.",
+      "missingDetails": [
+        "How and when you learned the knuckle method from your grandmother",
+        "A specific instance where your sense of 'almost right' was tested or proved wrong",
+        "What the dashi or bean cues are in sensory terms",
+        "Which steps of the go-kart tuning relied on instruments and which on feel"
+      ],
+      "connectedCardIds": [
+        "idea-2",
+        "idea-5",
+        "idea-7",
+        "idea-3"
+      ],
+      "narrativeApproach": "Build the essay around the phrase 'until they look right' as a gap in an instruction that you have to fill. Alternate between the kitchen and the parking lot, with each scene showing a moment where instruments or written steps run out and your perception takes over. Don't resolve the contradiction neatly. Explore what each method gives you that the other can't.",
+      "reflectiveQuestions": [
+        "What do the black beans actually look like when they 'look right'? What color, surface, or texture tells you?",
+        "The first time you cooked from her cards, how did you decide the beans were done? Were you right?",
+        "What exactly does a lean carburetor sound like to you, and how did you learn to recognize it?",
+        "When you put your knuckle in the rice water, what are you feeling for, and who showed you?",
+        "Was there a time your sense of 'almost right' disagreed with a gauge or timer? Which did you follow, and what happened?",
+        "While tuning the gear ratio toward 31 mph, which changes came from measurements and which came from feel?"
+      ]
+    },
+    {
+      "title": "Keeping old things going: cuttings, gold seams, and handwritten cards",
+      "ratings": {
+        "originality": "promising",
+        "specificity": "needs_more_detail",
+        "authenticity": "strong",
+        "narrativePotential": "promising"
+      },
+      "structure": [
+        "The fig cutting in the propagation greenhouse, taken before the pruning",
+        "The donabe cracking when you were fifteen",
+        "Choosing kintsugi with your grandmother instead of replacing the pot",
+        "December, the handwritten cards, two days of black beans",
+        "What 'continuing' something asks of you that 'replacing' would not"
+      ],
+      "connection": "Three cards show you continuing something old instead of starting over. You root cuttings from a 90-year-old fig tree before it is pruned back. You and your grandmother repaired your cracked donabe with kintsugi lacquer and gold instead of replacing it. Every December you cook osechi from her handwritten cards. In each case something carries forward: living tissue, a repaired pot, written instructions.",
+      "openingScenes": [
+        "Begin with the moment you and your grandmother decided to repair the donabe with gold instead of replacing it.",
+        "Begin with the moment you took a cutting from the 90-year-old fig on a Saturday morning, knowing the tree was about to be pruned back."
+      ],
+      "whyMeaningful": "The link between a greenhouse task and a family repair isn't obvious, and it rests on concrete objects you named: the fig, the gold seams, the cards. It can show how you relate to inheritance and repair without relying on a 'lesson learned' framing.",
+      "missingDetails": [
+        "How the donabe cracked and how you felt about it at the time",
+        "What the kintsugi process involved and how long it took",
+        "Whether the fig cuttings rooted successfully",
+        "Why the fig tree is being pruned back and what that means to you, if anything"
+      ],
+      "connectedCardIds": [
+        "idea-1",
+        "idea-4",
+        "idea-2"
+      ],
+      "narrativeApproach": "Treat the essay as a close look at three objects or acts of continuation, each with its own texture: a cutting, a seam, a card. Let them sit side by side and ask what each preserves and what each changes. The gold seam makes the break visible, a cutting is a new plant from an old one, and a recipe needs your judgment to finish it.",
+      "reflectiveQuestions": [
+        "Whose idea was the kintsugi repair, and what was said when you chose it over a new pot?",
+        "What did the lacquer and gold look and feel like as you worked, and which part of the repair did you do yourself?",
+        "What does the donabe look like now? Do you notice the seam when you cook rice in it?",
+        "What does rooting a fig cutting physically involve, and do you know whether any of yours took?",
+        "What is it like to read her handwriting while you cook, and has anything about the cards changed how you see them?"
+      ]
+    },
+    {
+      "title": "The night the machine failed: what can and can't be tuned",
+      "ratings": {
+        "originality": "promising",
+        "specificity": "needs_more_detail",
+        "authenticity": "promising",
+        "narrativePotential": "promising"
+      },
+      "structure": [
+        "Midnight in February: the heater has failed",
+        "Carrying seedlings, 300 of them, into the visitor center",
+        "The orchids are lost anyway",
+        "Back in the garage: an engine you can rebuild, a ratio you can retune",
+        "How you think about the limits of fixing things now, in your own terms"
+      ],
+      "connection": "You rebuild engines and can sense when something is almost right before a gauge shows it. Then a February freeze knocked out the greenhouse heater, you helped carry 300 seedlings to the visitor center at midnight, and the orchids were lost anyway. Your cards set someone fluent in machines against a night when a machine failed and the outcome was out of anyone's hands.",
+      "openingScenes": [
+        "Begin with the moment you learned the greenhouse heater had failed during the February freeze.",
+        "Begin with the moment you set down the last seedlings in the visitor center at midnight."
+      ],
+      "whyMeaningful": "The plain line 'We lost the orchids anyway' resists a tidy triumph story, which is valuable. Putting your mechanical confidence next to an outcome you couldn't change could show honest thinking about control. That is only possible if you supply what you actually noticed and felt.",
+      "missingDetails": [
+        "Whether you had any involvement with or thoughts about the heater itself",
+        "How you got the call or came to be there at midnight",
+        "Who else was there and what roles people took",
+        "What happened to the other seedlings",
+        "Any real link in your own experience between that night and your engine work; the cards don't state one"
+      ],
+      "connectedCardIds": [
+        "idea-6",
+        "idea-3",
+        "idea-5"
+      ],
+      "narrativeApproach": "Keep the account restrained and specific. Describe the midnight carry concretely, then let the contrast with your garage, where adjustments produce measurable results, raise a question instead of answering it. Don't turn the lost orchids into a lesson. Let them stay lost.",
+      "reflectiveQuestions": [
+        "What did the greenhouse feel, sound, and smell like when you arrived that night?",
+        "Who decided which plants to move first, and were the orchids left until late or moved but lost anyway?",
+        "When did you find out the orchids didn't survive, and what was your first reaction?",
+        "Did you think about the heater as a machine that night, or wonder what went wrong with it?",
+        "Has that night changed how you feel when an engine you're working on won't cooperate?"
+      ]
+    }
+  ],
+  "exploration": {
+    "themeIndex": 0,
+    "note": "The fig cuttings, the recipe cards and the gold seam feel connected. I keep old things alive by copying or mending them instead of replacing them.",
+    "deeperQuestions": [
+      "Think of one specific December when the black beans did or didn't 'look right.' What did you see, and what did you do next?",
+      "When did you first hear a lean carburetor before the tachometer confirmed it? Walk through that moment second by second: what you heard, what you suspected, what you checked.",
+      "Who taught you the knuckle method for rice water, and was there a time you doubted it and reached for a measuring cup instead? What happened?",
+      "You said you keep old things alive by copying or mending rather than replacing. When you rebuilt the 6.5 hp engine instead of buying a new one, was that the same impulse as copying your obāchan's cards, or a different one?",
+      "Where did the fig cuttings and the gold seam come from, and was there a moment with either one when you had to judge whether something was 'done' or 'alive enough' without a clear measurement?",
+      "Has trusting your senses ever been wrong, in the garage or the kitchen? What did that mistake teach you about when to trust a gauge and when to trust yourself?"
+    ],
+    "alternativeAngles": [
+      "Inheritance as a skill rather than an object: what you've kept from your obāchan isn't only the recipe cards but a way of judging 'almost right' that you now use on engines too.",
+      "Mending over replacing: the rebuilt engine, the copied recipe cards, the fig cuttings and the gold seam as one consistent choice about how you treat old things.",
+      "Gauge versus feel: tracing how you learned to trust instruments and how you learned to trust your senses, and what you do when the two disagree."
+    ],
+    "detailsToGather": [
+      "The exact wording on your obāchan's black bean card, including any other vague instructions she wrote and how you've interpreted them.",
+      "What a lean carburetor sounds like to you compared with a correctly tuned one, and what ready dashi looks, smells or sounds like, in your own words.",
+      "The tuning steps between your first test run and the 31 mph run: the gear ratios you tried and what made you change each one.",
+      "The story behind the fig cuttings and the gold seam: where each came from, who was involved, and what you did with your own hands.",
+      "Anything you've added to or changed on the recipe cards over the years, such as notes, corrections or your own copies."
+    ],
+    "createdAt": "2026-11-25T00:49:32.575Z"
+  },
+  "draft": {
+    "prompt": "Common App personal statement (topic of your choice)",
+    "text": "My obāchan's donabe cracked the winter I turned fifteen. A clean line ran from the rim almost to the base, and my mom said we should buy a new one. Instead, my grandmother and I spent a weekend sealing it with lacquer and gold powder, a repair called kintsugi. She let me paint the last inch of the seam myself.\n\nEvery December since, I cook osechi for New Year's in that pot, following her handwritten recipe cards. The cards are precise about everything except the black beans. Next to \"simmer\" she wrote only \"until they look right.\"\n\nThat drove me crazy. In our garage I tune a lawnmower engine for my go-kart with a tachometer and a feeler gauge, and I like numbers I can check. The first year, my beans split. The second year, they were hard. The third year, I stopped timing them and watched instead, the way she does.\n\nAt the botanical garden where I volunteer, the head gardener says cuttings root when they're ready, not when you are. I'm starting to think the best repairs work the same way."
+  },
+  "feedback": {
+    "overview": "This draft has a strong central image, a cracked pot repaired with gold, and a quietly surprising tension between your love of measurable precision and your grandmother's \"until they look right.\" At roughly 190 words, you have over 450 words of room. The biggest opportunity is to slow down inside the moments you've only summarized, especially the third year of beans and what you actually learned to see. Right now the essay gestures at growth more than it shows it.",
+    "strengths": [
+      {
+        "observation": "Your opening is concrete and immediate. It drops the reader into a specific object and moment without throat-clearing.",
+        "quote": "My obāchan's donabe cracked the winter I turned fifteen."
+      },
+      {
+        "observation": "This handwritten note is the heart of the essay. It is a real, quotable detail that creates a genuine problem for you to wrestle with.",
+        "quote": "Next to \"simmer\" she wrote only \"until they look right.\""
+      },
+      {
+        "observation": "The go-kart detail gives readers a vivid sense of how your mind works. It sets up a believable contrast with your grandmother's intuition.",
+        "quote": "I like numbers I can check."
+      },
+      {
+        "observation": "The three-year progression of failures gives the essay a satisfying shape and shows persistence without bragging.",
+        "quote": "The first year, my beans split. The second year, they were hard."
+      }
+    ],
+    "questions": [
+      "When you stopped timing the beans and watched instead, what exactly were you watching for? What does \"right\" look like now that you know?",
+      "Did you ever ask your grandmother what \"until they look right\" meant? If so, what did she say or do?",
+      "What was it like to paint the last inch of the seam yourself? What were you thinking, or what did she say as you did it?",
+      "Why did your mom want to replace the pot, and what made you or your grandmother decide to repair it instead?",
+      "Has learning to watch rather than measure changed anything in the garage, at the garden, or elsewhere? Or do you still prefer the tachometer, and is that tension okay?",
+      "Is your grandmother still cooking alongside you each December, or are you cooking from her cards on your own? That context could change how a reader feels about the ending."
+    ],
+    "specificityGaps": [
+      {
+        "quote": "The third year, I stopped timing them and watched instead, the way she does.",
+        "suggestion": "This is your turning point, but it passes in one sentence. Consider slowing down here. What did the pot, the beans, and the kitchen look like? What did you notice that you hadn't before?"
+      },
+      {
+        "quote": "That drove me crazy.",
+        "suggestion": "What did \"crazy\" look like in practice? Did you search online, call her, or try to reverse-engineer a time? A specific action would show your frustration."
+      },
+      {
+        "quote": "the way she does",
+        "suggestion": "Have you actually watched her cook beans? If so, what does she do with her hands, eyes, or spoon that you started copying?"
+      },
+      {
+        "quote": "At the botanical garden where I volunteer",
+        "suggestion": "The garden appears only once. If it matters, what have you done or seen there that connects to this idea? If it doesn't, consider whether it earns its place."
+      },
+      {
+        "quote": "I'm starting to think the best repairs work the same way.",
+        "suggestion": "What do you mean by \"repairs\" here: the pot, the beans, yourself, something else? Ask yourself what specifically you now believe that you didn't at fifteen."
+      }
+    ],
+    "structureNotes": [
+      "The whole draft is one paragraph. Breaking it at natural shifts (the repair, the recipe cards, the bean struggle, the reflection) would give each moment room to breathe and help you see where to expand.",
+      "The ending introduces two new ideas at once, the garden and \"repairs.\" Since the beans aren't a repair in the way the pot is, consider how to make the link between the kintsugi opening and the bean lesson clearer for the reader.",
+      "The kintsugi story and the bean story are currently side by side rather than intertwined. Think about whether the pot itself, cooking the beans in a repaired vessel, could connect them more tightly.",
+      "The final line arrives quickly after the turning point. Using some of your remaining word count to reflect on what changed in you could make the conclusion feel earned rather than stated."
+    ],
+    "promptFit": "This fits the open-topic Common App prompt well. It reveals your character, your family, and a real shift in how you think. At about 190 of 650 words, though, it reads more like an outline of a strong essay than the essay itself. Expanding the turning point and your reflection on it would let admissions readers see your growth rather than take it on faith."
+  },
+  "research": {
+    "college": "Cornell University",
+    "interests": [
+      "mechanical engineering",
+      "plant sciences"
+    ],
+    "section": "Academic programs",
+    "stats": {
+      "kept": 4,
+      "rejected": 0,
+      "sourcesSearched": 1
+    },
+    "findings": [
+      {
+        "title": "Accredited undergraduate Mechanical Engineering major in the Sibley School",
+        "summary": "The Sibley School of Mechanical and Aerospace Engineering offers an accredited undergraduate mechanical engineering program. The page says it gives a rigorous, comprehensive foundation and prepares students for engineering practice, graduate study, and interdisciplinary fields such as business, law, and medicine.",
+        "relevance": "This is the core undergraduate major for the student's interest in mechanical engineering.",
+        "evidence": "The Sibley School of Mechanical and Aerospace Engineering offers an accredited undergraduate program in mechanical engineering, delivering a rigorous and comprehensive foundation in the field.",
+        "source": {
+          "url": "https://www.mae.cornell.edu/mae/programs/undergraduate-programs/mechanical-engineering-major",
+          "title": "Major in Mechanical Engineering",
+          "isOfficial": true
+        },
+        "checkedAt": "2026-11-25T00:58:59.093Z"
+      },
+      {
+        "title": "Specialization options within the ME major",
+        "summary": "Students can specialize in mechanical systems and materials processing. They can also focus on fluid engineering, energy, and heat transfer systems.",
+        "relevance": "Lets a mechanical engineering student focus their studies. The energy track may link to sustainability-related interests, though the source does not mention plant sciences.",
+        "evidence": "Students can specialize in mechanical systems and materials processing or focus on fluid engineering, energy, and heat transfer systems, ensuring a well-rounded and adaptable education.",
+        "source": {
+          "url": "https://www.mae.cornell.edu/mae/programs/undergraduate-programs/mechanical-engineering-major",
+          "title": "Major in Mechanical Engineering",
+          "isOfficial": true
+        },
+        "checkedAt": "2026-11-25T00:58:59.093Z"
+      },
+      {
+        "title": "Major affiliation typically happens in sophomore year",
+        "summary": "Students generally apply to affiliate with a major during their sophomore year, though the major may grant earlier affiliation at its discretion. Students apply by contacting the undergraduate office and completing an affiliation application.",
+        "relevance": "Explains when and how an incoming engineering student would formally join the mechanical engineering major.",
+        "evidence": "Students generally apply for affiliation with a major during their sophomore year, although earlier affiliation may be granted at the discretion of the major.",
+        "source": {
+          "url": "https://www.mae.cornell.edu/mae/programs/undergraduate-programs/mechanical-engineering-major",
+          "title": "Major in Mechanical Engineering",
+          "isOfficial": true
+        },
+        "checkedAt": "2026-11-25T00:58:59.093Z"
+      },
+      {
+        "title": "Hands-on learning through research, project teams, and internships",
+        "summary": "The ME program encourages students to apply classroom learning in research, project teams, and internships.",
+        "relevance": "Shows that undergraduate mechanical engineering students have experiential learning opportunities.",
+        "evidence": "There are many exciting ways to take what you are learning in your classes and start to apply it in challenging and rewarding settings. Find out more about research, project teams, and internship opportunities.",
+        "source": {
+          "url": "https://www.mae.cornell.edu/mae/programs/undergraduate-programs/mechanical-engineering-major",
+          "title": "Major in Mechanical Engineering",
+          "isOfficial": true
+        },
+        "checkedAt": "2026-11-25T00:58:59.093Z"
+      }
+    ]
+  }
+}

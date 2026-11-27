@@ -1,0 +1,62 @@
+{
+ "intro": {
+  "text": "Meet Sam, a sample student, and their first week with College Atlas.",
+  "caption": "Meet Sam, a sample student, and their first week with CollegeAtlas.",
+  "dur": 4.096
+ },
+ "plant1": {
+  "text": "Sam doesn't start with an essay. They plant small, true details as idea cards.",
+  "caption": "Sam doesn't start with an essay. They plant small, true details as idea cards.",
+  "dur": 4.821
+ },
+ "plant2": {
+  "text": "A botanical garden, a grandmother's recipe, a go-kart engine. They don't need to connect yet.",
+  "caption": "A botanical garden, a grandmother's recipe, a go-kart engine. They don't need to connect yet.",
+  "dur": 5.632
+ },
+ "disc1": {
+  "text": "One click, and the AI reads only Sam's cards, looking for links between ideas that seem unrelated.",
+  "caption": "One click, and the AI reads only Sam's cards, looking for links between ideas that seem unrelated.",
+  "dur": 6.485
+ },
+ "disc2": {
+  "text": "Each theme cites Sam's own cards, and ends with a question to answer, not a paragraph to copy.",
+  "caption": "Each theme cites Sam's own cards, and ends with a question to answer, not a paragraph to copy.",
+  "dur": 5.867
+ },
+ "disc3": {
+  "text": "Sam can compare angles, and pick the one that feels most like them.",
+  "caption": "Sam can compare angles, and pick the one that feels most like them.",
+  "dur": 3.627
+ },
+ "out1": {
+  "text": "A theme becomes a shape: beats to write, scenes to open on, and details still missing.",
+  "caption": "A theme becomes a shape: beats to write, scenes to open on, and details still missing.",
+  "dur": 5.205
+ },
+ "out2": {
+  "text": "Every beat is a prompt for Sam to fill in. The writing stays theirs.",
+  "caption": "Every beat is a prompt for Sam to fill in. The writing stays theirs.",
+  "dur": 3.861
+ },
+ "fb1": {
+  "text": "Feedback points at Sam's exact sentences: what's working, and where a detail would help.",
+  "caption": "Feedback points at Sam's exact sentences: what's working, and where a detail would help.",
+  "dur": 5.248
+ },
+ "fb2": {
+  "text": "It asks questions instead of rewriting. Every word in the essay is Sam's.",
+  "caption": "It asks questions instead of rewriting. Every word in the essay is Sam's.",
+  "dur": 4.395
+ },
+ "res1": {
+  "text": "Research reads only the college's official pages, and keeps a finding only if its quote is really there.",
+  "caption": "Research reads only the college's official pages, and keeps a finding only if its quote is really there.",
+  "dur": 6.272
+ },
+ "end": {
+  "text": "Your ideas. Your words. Try College Atlas, free.",
+  "caption": "",
+  "dur": 3.349
+ }
+}

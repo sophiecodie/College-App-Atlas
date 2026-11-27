@@ -47,8 +47,8 @@ export function AppShell({ isAdmin, isGuest = false, children }: { isAdmin: bool
     });
   }
 
-  // Onboarding is a standalone, focused flow.
-  if (pathname.startsWith("/welcome")) {
+  // Onboarding is a standalone, focused flow, and the landing page has its own header.
+  if (pathname === "/" || pathname.startsWith("/welcome")) {
     return <>{children}</>;
   }
 
@@ -58,7 +58,7 @@ export function AppShell({ isAdmin, isGuest = false, children }: { isAdmin: bool
     <div className={`app-frame ${collapsed ? "collapsed" : ""} ${mobileOpen ? "mobile-open" : ""}`}>
       <aside aria-label="Primary" className="app-sidebar">
         <div className="sidebar-brand">
-          <Link className="brand-mark" href="/app">
+          <Link className="brand-mark" href="/" title="Back to the CollegeAtlas home page">
             CollegeAtlas<span className="sparkle">✦</span>
           </Link>
           <button
@@ -119,7 +119,7 @@ export function AppShell({ isAdmin, isGuest = false, children }: { isAdmin: bool
           <button aria-label="Open menu" className="sidebar-collapse" onClick={() => setMobileOpen(true)} type="button">
             <Menu size={18} />
           </button>
-          <Link className="brand-mark" href="/app">
+          <Link className="brand-mark" href="/" title="Back to the CollegeAtlas home page">
             CollegeAtlas<span className="sparkle">✦</span>
           </Link>
           <span style={{ width: 30 }} />

@@ -1,0 +1,14 @@
+[
+ ["intro", "Meet Sam, a sample student, and their first week with College Atlas.", "Meet Sam, a sample student, and their first week with CollegeAtlas."],
+ ["plant1", "Sam doesn't start with an essay. They plant small, true details as idea cards.", null],
+ ["plant2", "A botanical garden, a grandmother's recipe, a go-kart engine. They don't need to connect yet.", null],
+ ["disc1", "One click, and the AI reads only Sam's cards, looking for links between ideas that seem unrelated.", null],
+ ["disc2", "Each theme cites Sam's own cards, and ends with a question to answer, not a paragraph to copy.", null],
+ ["disc3", "Sam can compare angles, and pick the one that feels most like them.", null],
+ ["out1", "A theme becomes a shape: beats to write, scenes to open on, and details still missing.", null],
+ ["out2", "Every beat is a prompt for Sam to fill in. The writing stays theirs.", null],
+ ["fb1", "Feedback points at Sam's exact sentences: what's working, and where a detail would help.", null],
+ ["fb2", "It asks questions instead of rewriting. Every word in the essay is Sam's.", null],
+ ["res1", "Research reads only the college's official pages, and keeps a finding only if its quote is really there.", null],
+ ["end", "Your ideas. Your words. Try College Atlas, free.", ""]
+]

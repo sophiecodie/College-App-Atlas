@@ -96,6 +96,7 @@ const extractSchema = z.object({
 
 export const EXTRACT_INSTRUCTIONS = [
   "You extract college research findings for a student from the provided source pages ONLY.",
+  "The student is a high school student applying for undergraduate admission. Prefer undergraduate majors, courses, research open to undergraduates, and student organizations. Skip graduate-only degrees and programs.",
   "Every finding must be stated in its source text. Do not use outside knowledge. Do not invent or guess courses, course numbers, labs, professors, clubs, statistics, or policies.",
   "evidence must be copied word for word from the cited source text (a contiguous passage, under 40 words).",
   "relevance explains briefly how the finding connects to the student's stated interests; don't overstate.",
@@ -130,7 +131,8 @@ export async function researchSection(
   const domain = officialDomain(college.websiteUrl ?? college.admissionsUrl);
   if (!domain) throw new Error(`${college.name} has no official website on file, so research can't be limited to official sources.`);
 
-  const query = `${college.name} ${interests.join(" ")} ${SECTION_INFO[section].query}`.trim();
+  // Students are applying to college, so steer search toward undergraduate pages.
+  const query = `${college.name} undergraduate ${interests.join(" ")} ${SECTION_INFO[section].query}`.trim();
   const results = (await deps.search(query, { domain, maxResults: 6 })).filter((row) => isOnDomain(row.url, domain)).slice(0, 4);
 
   const sources: Array<{ number: number; url: string; title: string; text: string }> = [];

@@ -234,6 +234,9 @@ export function IdeaGarden({ cards: initialCards, connections: initialConnection
                 Plant a few ideas that seem unrelated: a hobby, a family ritual, an object you keep, something you notice that others don&apos;t.
                 Concrete details make better connections.
               </p>
+              <a className="subtle-link garden-demo-link" href="/demo">
+                See an example first →
+              </a>
             </div>
           ) : null}
           <AnimatePresence>
